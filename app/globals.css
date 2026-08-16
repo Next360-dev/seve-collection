@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #000000;
+  --color-brand-secondary: #555555;
+  --color-neutral-background: #ffffff;
+  --color-neutral-surface: #f8f8f8;
+  --color-text-primary: #000000;
+  --color-text-secondary: #555555;
+
+  --font-primary: "Cinzel", serif;
+  --font-secondary: "Lato", sans-serif;
+
+  --spacing-s: 16px;
+  --spacing-m: 24px;
+  --spacing-l: 32px;
+  --spacing-xl: 48px;
+
+  --shadow-cta: 0 4px 15px rgba(0, 0, 0, 0.2);
+  --shadow-card: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+/* ── Reveal Animation ── */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Image Hover Scale ── */
+
+.img-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.img-container img {
+  transition: transform 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  width: 100%;
+  display: block;
+}
+
+.img-container:hover img {
+  transform: scale(1.08);
+}
+
+/* ── Staggered Grid ── */
+
+@media (min-width: 1024px) {
+  .stagger-col:nth-child(even) {
+    margin-top: 4rem;
+  }
+}
+
+/* ── Hero Text Shadow ── */
+
+.hero-text-shadow {
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ── Body ── */
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
